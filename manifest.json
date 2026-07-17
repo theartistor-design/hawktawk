@@ -1,0 +1,26 @@
+{
+  "name": "Hawk Talk Solutions Ltd",
+  "short_name": "Hawk Talk",
+  "description": "Leading UK Business Services Provider",
+  "start_url": "/hawk_talk_corporate_light_mode.html",
+  "display": "standalone",
+  "background_color": "#f6fafe",
+  "theme_color": "#00152a",
+  "icons": [
+    {
+      "src": "/assets/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

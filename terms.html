@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Terms of Service | Hawk Talk Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/dist/output.css">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#00152a">
+</head>
+<body class="bg-surface-bright text-on-surface font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed flex flex-col min-h-screen">
+
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<nav class="flex justify-between items-center max-w-container-max mx-auto px-margin-desktop py-4">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Hawk Talk Solutions</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none rounded" href="hawk_talk_corporate_light_mode.html" id="nav-home">Home</a>
+</div>
+<a href="hawk_talk_corporate_light_mode.html#contact" id="nav-contact" class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-md hover:bg-primary-container transition-all active:scale-95 focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none">
+                Contact Us
+</a>
+</nav>
+</header>
+
+<main class="pt-32 pb-20 flex-grow" id="main-content">
+<div class="max-w-3xl mx-auto px-margin-mobile md:px-0">
+<h1 class="text-3xl font-bold text-primary mb-6">Terms of Service</h1>
+<div class="space-y-6 text-on-surface-variant leading-relaxed">
+    <p>Last updated: July 18, 2026</p>
+    <p>Please read these Terms of Service ("Terms") carefully before using the website or services operated by <strong>Hawk Talk Solutions Ltd</strong>.</p>
+    
+    <h2 class="text-xl font-bold text-primary mt-8">1. Engagement & Services</h2>
+    <p>Hawk Talk Solutions Ltd provides business services including utilities auditing, merchant payment terminals arrangement, EPOS systems, accounting advisory, and website development services to UK small and medium enterprises (SMEs).</p>
+
+    <h2 class="text-xl font-bold text-primary mt-8">2. Business Finance Model</h2>
+    <p>Hawk Talk Solutions Ltd introduces businesses to third-party finance providers and lenders. We do not ourselves lend, broke, or make credit decisions, and we may receive a referral fee or commission from lenders for introductions made.</p>
+
+    <h2 class="text-xl font-bold text-primary mt-8">3. Accuracy of Quotes & Third Parties</h2>
+    <p>Any commercial energy, EPOS, or financing quotes provided are estimates based on details you submit. Actual contracts are executed directly between you and the respective utility provider, merchant bank, or commercial lender. We do not assume responsibility for the final terms, rates, or performance of these third-party contracts.</p>
+
+    <h2 class="text-xl font-bold text-primary mt-8">4. Web Development and Digital Services</h2>
+    <p>Bespoke web development and digital marketing services are subject to specific project agreements detailing scope, delivery schedules, and payment terms. Upon full payment, the ownership of custom website components transfers to the client, while underlying open-source modules and templates remain subject to their respective licenses.</p>
+
+    <h2 class="text-xl font-bold text-primary mt-8">5. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable UK law, Hawk Talk Solutions Ltd and its officers shall not be liable for any indirect, incidental, or consequential damages resulting from the use or inability to use our website or services, including loss of business profit or revenue.</p>
+
+    <h2 class="text-xl font-bold text-primary mt-8">6. Governing Law</h2>
+    <p>These Terms shall be governed by and construed in accordance with the laws of England and Wales. Any disputes arising in connection with these terms shall be subject to the exclusive jurisdiction of the courts of England and Wales.</p>
+</div>
+</div>
+</main>
+
+<!-- Footer -->
+<footer class="w-full mt-auto bg-primary border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto px-margin-desktop py-stack-lg">
+<div class="flex flex-col items-center md:items-start mb-8 md:mb-0">
+<span class="font-headline-md text-headline-md font-bold text-on-primary mb-2">Hawk Talk Solutions</span>
+<p class="text-on-primary-container text-label-sm max-w-xs text-center md:text-left">Leading-edge consultancy for the modern British business landscape.</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-4 text-on-primary-container">
+<div class="flex flex-wrap justify-center gap-6">
+<a class="hover:text-white transition-all font-body-md text-body-md hover:underline underline-offset-4" href="privacy-policy.html">Privacy Policy</a>
+<a class="hover:text-white transition-all font-body-md text-body-md hover:underline underline-offset-4" href="terms.html">Terms of Service</a>
+<a class="hover:text-white transition-all font-body-md text-body-md hover:underline underline-offset-4" href="cookie-policy.html">Cookie Policy</a>
+</div>
+<div class="text-label-sm text-center md:text-right space-y-1">
+  <!-- CLIENT TO CONFIRM -->
+  <p>Registered Office: Office 3695, 182-184 High Street North, London, E6 2JA, United Kingdom</p>
+  <!-- CLIENT TO CONFIRM -->
+  <p>Registered in England &amp; Wales, Company No. [COMPANY_NUMBER]</p>
+</div>
+<p class="text-label-sm">© <span id="copyright-year">2026</span> Hawk Talk Solutions Ltd. Registered in England &amp; Wales.</p>
+</div>
+</div>
+</footer>
+
+<script>
+  if (document.referrer && (document.referrer.includes('hawk_talk_corporate_light_mode') || document.referrer.includes('hawk-talk-solutions'))) {
+    const urlParts = document.referrer.split('/');
+    const referrerFilename = urlParts[urlParts.length - 1] || 'hawk_talk_corporate_light_mode.html';
+    
+    document.getElementById('nav-home').href = referrerFilename;
+    document.getElementById('nav-contact').href = referrerFilename.split('#')[0] + '#contact';
+  }
+  document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
