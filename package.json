@@ -13,5 +13,8 @@
   "type": "commonjs",
   "devDependencies": {
     "tailwindcss": "^3.4.15"
+  },
+  "dependencies": {
+    "sharp": "^0.35.3"
   }
 }
